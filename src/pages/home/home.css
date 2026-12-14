@@ -1,0 +1,95 @@
+.main {
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.main div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+}
+
+.main h1 {
+    font-size: 40px;
+}
+
+.main button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #E31E24;
+    border-radius: 20px;
+    color: white;
+}
+
+.container-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.item {
+    padding: 30px;
+    background: linear-gradient(252.9deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 61.77%);
+    border-top: 1px solid #E31E24;
+    border-bottom: 1px solid #E31E24;
+    border-top-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position: relative;
+}
+
+.item img {
+    position: absolute;
+    right: 10px;
+}
+
+.container-card {
+    padding: 60px 0;
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 40px 0;
+}
+
+.card-title a {
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .main {
+        flex-direction: column-reverse;
+        padding: 20px;
+    }
+
+    .main img {
+        width: 100%;
+        padding: 40px 0;
+    }
+
+    .container-block {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .card-title {
+        flex-direction: column;
+    }
+}
